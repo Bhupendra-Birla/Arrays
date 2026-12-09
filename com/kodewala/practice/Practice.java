@@ -2,6 +2,7 @@ package com.kodewala.practice;
 
 public class Practice {
 //          int x ;
+	        int y;
 //		
 //		Practice(int x){
 //			this.x = x;
